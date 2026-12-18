@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300">
+<rect width="880" height="300" fill="#FFFCF8"/>
+<g transform="translate(0,10)">
+<rect x="130" y="50" width="100" height="150" fill="#FEFECE" stroke="#831100" stroke-width="2"/>
+<text x="130" y="42" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">U1A</text>
+<polyline points="130,75 100,75" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="136" y="80" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="start">TCK</text>
+<text x="115.0" y="71" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">23</text>
+<polyline points="100,75 15,75" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="18" y="70" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">JTAG-TCK</text>
+<polyline points="130,100 100,100" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="136" y="105" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="start">TMS</text>
+<text x="115.0" y="96" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">22</text>
+<polyline points="100,100 15,100" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="18" y="95" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">JTAG-TMS</text>
+<polyline points="130,125 100,125" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="136" y="130" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="start">TDI</text>
+<text x="115.0" y="121" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">21</text>
+<polyline points="100,125 15,125" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="18" y="120" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">JTAG-TDI</text>
+<polyline points="130,150 100,150" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="136" y="155" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="start">NRST</text>
+<text x="115.0" y="146" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">6</text>
+<polyline points="100,150 15,150" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="18" y="145" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">nRESET</text>
+<polyline points="130,175 100,175" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="136" y="180" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="start">BOOT0</text>
+<text x="115.0" y="171" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">31</text>
+<polyline points="100,175 15,175" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="18" y="170" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">BOOT0</text>
+<polyline points="230,75 260,75" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="224" y="80" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">TDO</text>
+<text x="245.0" y="71" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">24</text>
+<polyline points="260,75 340,75" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="266" y="70" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">JTAG-TDO</text>
+<text x="180" y="270" font-family="sans-serif" font-size="13" fill="#646464" text-anchor="middle" font-style="italic">Configuration</text>
+<rect x="420" y="90" width="110" height="80" fill="#FEFECE" stroke="#831100" stroke-width="2"/>
+<text x="418" y="82" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="end">U1B</text>
+<polyline points="450,90 450,60" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="450" y="107" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="middle">VDD</text>
+<text x="455" y="79.0" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="start">4</text>
+<polyline points="450,60 450,30" fill="none" stroke="#800000" stroke-width="2.5"/>
+<polyline points="438,30 462,30" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="450" y="22" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">3V3</text>
+<polyline points="500,90 500,60" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="500" y="107" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="middle">VDDA</text>
+<text x="505" y="79.0" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="start">5</text>
+<polyline points="500,60 500,30" fill="none" stroke="#800000" stroke-width="2.5"/>
+<polyline points="488,30 512,30" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="500" y="22" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">3V3-A</text>
+<polyline points="450,170 450,200" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="450" y="163" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="middle">VSS</text>
+<text x="455" y="189.0" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="start">3</text>
+<polyline points="450,200 450,212" fill="none" stroke="#800000" stroke-width="2.5"/>
+<path d="M439,212 L461,212 L450,228 z" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="450" y="245" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">0V</text>
+<polyline points="500,170 500,200" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="500" y="163" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="middle">VSSA</text>
+<text x="505" y="189.0" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="start">2</text>
+<polyline points="500,200 500,212" fill="none" stroke="#800000" stroke-width="2.5"/>
+<path d="M489,212 L511,212 L500,228 z" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="500" y="245" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">0V</text>
+<text x="475" y="270" font-family="sans-serif" font-size="13" fill="#646464" text-anchor="middle" font-style="italic">Power</text>
+<rect x="650" y="40" width="90" height="175" fill="#FEFECE" stroke="#831100" stroke-width="2"/>
+<text x="650" y="32" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">U1C</text>
+<polyline points="740,65 770,65" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="734" y="70" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">PA0</text>
+<text x="755.0" y="61" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">7</text>
+<polyline points="770,65 865,65" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="788" y="60" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">BTN-1</text>
+<polyline points="740,90 770,90" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="734" y="95" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">PA1</text>
+<text x="755.0" y="86" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">8</text>
+<polyline points="770,90 865,90" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="788" y="85" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">BTN-2</text>
+<polyline points="740,115 770,115" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="734" y="120" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">PA2</text>
+<text x="755.0" y="111" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">9</text>
+<polyline points="770,115 865,115" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="788" y="110" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">UART-TX</text>
+<polyline points="740,140 770,140" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="734" y="145" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">PA3</text>
+<text x="755.0" y="136" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">10</text>
+<polyline points="770,140 865,140" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="788" y="135" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">UART-RX</text>
+<polyline points="740,165 770,165" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="734" y="170" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">PA4</text>
+<text x="755.0" y="161" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">11</text>
+<polyline points="764,159 776,171" fill="none" stroke="#D00000" stroke-width="2"/>
+<polyline points="764,171 776,159" fill="none" stroke="#D00000" stroke-width="2"/>
+<polyline points="740,190 770,190" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="734" y="195" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">PA5</text>
+<text x="755.0" y="186" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">12</text>
+<polyline points="770,190 865,190" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="788" y="185" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">SPI-SCK</text>
+<text x="695" y="270" font-family="sans-serif" font-size="13" fill="#646464" text-anchor="middle" font-style="italic">IO</text>
+</g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 330" width="440" height="330">
+<rect width="440" height="330" fill="#FFFCF8"/>
+<g transform="translate(0,0)">
+<rect x="110" y="30" width="100" height="240" fill="#FEFECE" stroke="#831100" stroke-width="2"/>
+<text x="110" y="22" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">U1C</text>
+<text x="110" y="290" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">STM32G031K8</text>
+<polyline points="210,52 240,52" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="204" y="57" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">PA0</text>
+<text x="225.0" y="48" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">7</text>
+<polyline points="240,52 400,52" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="250" y="47" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">BTN-1</text>
+<polyline points="210,74 240,74" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="204" y="79" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">PA1</text>
+<text x="225.0" y="70" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">8</text>
+<polyline points="240,74 400,74" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="250" y="69" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">BTN-2</text>
+<polyline points="210,96 240,96" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="204" y="101" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">PA2</text>
+<text x="225.0" y="92" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">9</text>
+<polyline points="240,96 400,96" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="250" y="91" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">MCU-UART-TX</text>
+<polyline points="210,118 240,118" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="204" y="123" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">PA3</text>
+<text x="225.0" y="114" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">10</text>
+<polyline points="240,118 400,118" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="250" y="113" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">MCU-UART-RX</text>
+<polyline points="210,140 240,140" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="204" y="145" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">PA4</text>
+<text x="225.0" y="136" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">11</text>
+<polyline points="234,134 246,146" fill="none" stroke="#D00000" stroke-width="2"/>
+<polyline points="234,146 246,134" fill="none" stroke="#D00000" stroke-width="2"/>
+<polyline points="210,162 240,162" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="204" y="167" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">PA5</text>
+<text x="225.0" y="158" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">12</text>
+<polyline points="240,162 400,162" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="250" y="157" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">SPI-SCK</text>
+<polyline points="210,184 240,184" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="204" y="189" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">PA6</text>
+<text x="225.0" y="180" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">13</text>
+<polyline points="240,184 400,184" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="250" y="179" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">SPI-MISO</text>
+<polyline points="210,206 240,206" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="204" y="211" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">PA7</text>
+<text x="225.0" y="202" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">14</text>
+<polyline points="240,206 400,206" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="250" y="201" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">SPI-MOSI</text>
+<polyline points="210,228 240,228" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="204" y="233" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">PA8</text>
+<text x="225.0" y="224" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">15</text>
+<polyline points="240,228 400,228" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="250" y="223" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">LED-CTL</text>
+<polyline points="210,250 240,250" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="204" y="255" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">PA9</text>
+<text x="225.0" y="246" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">16</text>
+<polyline points="234,244 246,256" fill="none" stroke="#D00000" stroke-width="2"/>
+<polyline points="234,256 246,244" fill="none" stroke="#D00000" stroke-width="2"/>
+</g>
+</svg>

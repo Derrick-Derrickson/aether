@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 210" width="580" height="210">
+<rect width="580" height="210" fill="#FFFCF8"/>
+<g transform="translate(0,0)">
+<rect x="20" y="20" width="540" height="162" fill="white" stroke="#222" stroke-width="1.5"/>
+<text x="26" y="39" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="start" font-weight="bold">TITLE</text>
+<text x="116" y="39" font-family="sans-serif" font-size="13" fill="#111" text-anchor="start">Power Supply</text>
+<polyline points="20,48 440,48" fill="none" stroke="#222" stroke-width="1"/>
+<text x="26" y="67" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="start" font-weight="bold">PROJECT</text>
+<text x="116" y="67" font-family="sans-serif" font-size="13" fill="#111" text-anchor="start">Example Project</text>
+<polyline points="20,76 440,76" fill="none" stroke="#222" stroke-width="1"/>
+<text x="26" y="95" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="start" font-weight="bold">DRAWN BY</text>
+<text x="116" y="95" font-family="sans-serif" font-size="13" fill="#111" text-anchor="start">A. Engineer</text>
+<polyline points="250,76 250,104" fill="none" stroke="#222" stroke-width="1"/>
+<polyline points="330,76 330,104" fill="none" stroke="#222" stroke-width="1"/>
+<text x="256" y="95" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="start" font-weight="bold">CHECKED</text>
+<text x="336" y="95" font-family="sans-serif" font-size="13" fill="#111" text-anchor="start">B. Reviewer</text>
+<polyline points="20,104 440,104" fill="none" stroke="#222" stroke-width="1"/>
+<text x="26" y="123" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="start" font-weight="bold">REVISION</text>
+<text x="116" y="123" font-family="sans-serif" font-size="13" fill="#111" text-anchor="start">B</text>
+<polyline points="250,104 250,132" fill="none" stroke="#222" stroke-width="1"/>
+<polyline points="330,104 330,132" fill="none" stroke="#222" stroke-width="1"/>
+<text x="256" y="123" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="start" font-weight="bold">SHEET</text>
+<text x="336" y="123" font-family="sans-serif" font-size="13" fill="#111" text-anchor="start">3 of 8</text>
+<polyline points="20,132 440,132" fill="none" stroke="#222" stroke-width="1"/>
+<text x="26" y="151" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="start" font-weight="bold">DATE</text>
+<text x="116" y="151" font-family="sans-serif" font-size="13" fill="#111" text-anchor="start">2026-11-03</text>
+<polyline points="250,132 250,160" fill="none" stroke="#222" stroke-width="1"/>
+<polyline points="330,132 330,160" fill="none" stroke="#222" stroke-width="1"/>
+<text x="256" y="151" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="start" font-weight="bold">FILE</text>
+<text x="336" y="151" font-family="sans-serif" font-size="13" fill="#111" text-anchor="start">power.SchDoc</text>
+<polyline points="110,20 110,160" fill="none" stroke="#222" stroke-width="1"/>
+<polyline points="440,20 440,160" fill="none" stroke="#222" stroke-width="1"/>
+<polyline points="20,160 560,160" fill="none" stroke="#222" stroke-width="1"/>
+<text x="500.0" y="96" font-family="sans-serif" font-size="16" fill="#646464" text-anchor="middle" font-weight="bold">LOGO</text>
+<text x="26" y="176" font-family="sans-serif" font-size="11" fill="#333" text-anchor="start">© 2026 Example Company. All rights reserved.</text>
+</g>
+</svg>

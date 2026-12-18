@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 230" width="840" height="230">
+<rect width="840" height="230" fill="#FFFCF8"/>
+<g transform="translate(0,0)">
+<rect x="30" y="40" width="36" height="98" fill="#FEFECE" stroke="#831100" stroke-width="2"/>
+<text x="30" y="32" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">P1</text>
+<text x="48" y="64" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="middle">1</text>
+<text x="48" y="86" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="middle">2</text>
+<text x="48" y="108" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="middle">3</text>
+<text x="48" y="130" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="middle">4</text>
+<rect x="250" y="60" width="90" height="98" fill="#FEFECE" stroke="#831100" stroke-width="2"/>
+<text x="250" y="52" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">U2</text>
+<text x="258" y="84" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="start">SWDIO</text>
+<text x="258" y="106" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="start">SWCLK</text>
+<text x="258" y="128" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="start">NRST</text>
+<text x="258" y="150" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="start">SWO</text>
+<polyline points="66,60 110,60 110,124 250,124" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="66,82 150,82 150,80 250,80" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="66,104 130,104 130,146 250,146" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="66,126 170,126 170,102 250,102" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="110,60 110,190 200,190 200,124 250,124" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="170" y="222" font-family="sans-serif" font-size="14" fill="#D00000" text-anchor="middle" font-weight="bold">Wires across the sheet (avoid)</text>
+<rect x="440" y="40" width="36" height="98" fill="#FEFECE" stroke="#831100" stroke-width="2"/>
+<text x="440" y="32" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">P1</text>
+<text x="458" y="64" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="middle">1</text>
+<text x="458" y="86" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="middle">2</text>
+<text x="458" y="108" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="middle">3</text>
+<text x="458" y="130" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="middle">4</text>
+<rect x="730" y="60" width="90" height="98" fill="#FEFECE" stroke="#831100" stroke-width="2"/>
+<text x="730" y="52" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">U2</text>
+<text x="738" y="84" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="start">SWDIO</text>
+<text x="738" y="106" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="start">SWCLK</text>
+<text x="738" y="128" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="start">NRST</text>
+<text x="738" y="150" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="start">SWO</text>
+<polyline points="476,60 580,60" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="482" y="55" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">DBG-SWDIO</text>
+<polyline points="476,82 580,82" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="482" y="77" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">DBG-SWCLK</text>
+<polyline points="476,104 580,104" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="482" y="99" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">DBG-NRST</text>
+<polyline points="476,126 580,126" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="482" y="121" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">DBG-SWO</text>
+<polyline points="620,80 730,80" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="722" y="75" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="end">DBG-SWDIO</text>
+<polyline points="620,102 730,102" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="722" y="97" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="end">DBG-SWCLK</text>
+<polyline points="620,124 730,124" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="722" y="119" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="end">DBG-NRST</text>
+<polyline points="620,146 730,146" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="722" y="141" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="end">DBG-SWO</text>
+<text x="640" y="222" font-family="sans-serif" font-size="14" fill="#00A000" text-anchor="middle" font-weight="bold">Net labels (use)</text>
+</g>
+</svg>

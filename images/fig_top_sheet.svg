@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330">
+<rect width="760" height="330" fill="#FFFCF8"/>
+<g transform="translate(0,0)">
+<rect x="40" y="60" width="150" height="140" fill="#80FF80" stroke="#831100" stroke-width="2"/>
+<text x="40" y="40" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="start">U_POWER</text>
+<text x="40" y="54" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="start">power.SchDoc</text>
+<rect x="300" y="60" width="160" height="160" fill="#80FF80" stroke="#831100" stroke-width="2"/>
+<text x="300" y="40" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="start">U_MCU</text>
+<text x="300" y="54" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="start">mcu.SchDoc</text>
+<rect x="580" y="60" width="150" height="140" fill="#80FF80" stroke="#831100" stroke-width="2"/>
+<text x="580" y="40" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="start">U_SENSORS</text>
+<text x="580" y="54" font-family="sans-serif" font-size="12" fill="#000080" text-anchor="start">sensors.SchDoc</text>
+<polygon points="170,94 184,94 190,100 184,106 170,106" fill="#FFFF80" stroke="#800000" stroke-width="1.2"/>
+<text x="165" y="104" font-family="sans-serif" font-size="12" fill="#800000" text-anchor="end">3V3-PG</text>
+<polygon points="300,94 314,94 320,100 314,106 300,106" fill="#FFFF80" stroke="#800000" stroke-width="1.2"/>
+<text x="325" y="104" font-family="sans-serif" font-size="12" fill="#800000" text-anchor="start">3V3-PG</text>
+<polyline points="190,100 300,100" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polygon points="440,94 454,94 460,100 454,106 440,106" fill="#FFFF80" stroke="#800000" stroke-width="1.2"/>
+<text x="435" y="104" font-family="sans-serif" font-size="12" fill="#800000" text-anchor="end">I2C-SCL</text>
+<polygon points="580,94 594,94 600,100 594,106 580,106" fill="#FFFF80" stroke="#800000" stroke-width="1.2"/>
+<text x="605" y="104" font-family="sans-serif" font-size="12" fill="#800000" text-anchor="start">I2C-SCL</text>
+<polyline points="460,100 580,100" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polygon points="446,119 454,119 460,125 454,131 446,131 440,125" fill="#FFFF80" stroke="#800000" stroke-width="1.2"/>
+<text x="435" y="129" font-family="sans-serif" font-size="12" fill="#800000" text-anchor="end">I2C-SDA</text>
+<polygon points="586,119 594,119 600,125 594,131 586,131 580,125" fill="#FFFF80" stroke="#800000" stroke-width="1.2"/>
+<text x="605" y="129" font-family="sans-serif" font-size="12" fill="#800000" text-anchor="start">I2C-SDA</text>
+<polyline points="460,125 580,125" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polygon points="446,159 460,159 460,171 446,171 440,165" fill="#FFFF80" stroke="#800000" stroke-width="1.2"/>
+<text x="435" y="169" font-family="sans-serif" font-size="12" fill="#800000" text-anchor="end">SENS-INT</text>
+<polygon points="586,159 600,159 600,171 586,171 580,165" fill="#FFFF80" stroke="#800000" stroke-width="1.2"/>
+<text x="605" y="169" font-family="sans-serif" font-size="12" fill="#800000" text-anchor="start">SENS-INT</text>
+<polyline points="460,165 580,165" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<circle cx="260" cy="285" r="11" fill="#FFFCF8" stroke="#000080" stroke-width="2"/>
+<text x="260" y="266" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">MH1</text>
+<circle cx="310" cy="285" r="11" fill="#FFFCF8" stroke="#000080" stroke-width="2"/>
+<text x="310" y="266" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">MH2</text>
+<circle cx="360" cy="285" r="11" fill="#FFFCF8" stroke="#000080" stroke-width="2"/>
+<text x="360" y="266" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">MH3</text>
+<circle cx="410" cy="285" r="11" fill="#FFFCF8" stroke="#000080" stroke-width="2"/>
+<text x="410" y="266" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">MH4</text>
+<circle cx="460" cy="285" r="11" fill="#0000FF" stroke="#000080" stroke-width="2"/>
+<text x="460" y="266" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">FD1</text>
+<circle cx="510" cy="285" r="11" fill="#0000FF" stroke="#000080" stroke-width="2"/>
+<text x="510" y="266" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">FD2</text>
+</g>
+</svg>

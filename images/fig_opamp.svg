@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 410" width="540" height="410">
+<rect width="540" height="410" fill="#FFFCF8"/>
+<g transform="translate(0,0)">
+<polygon points="260,105.0 260,195.0 350,150" fill="#FEFECE" stroke="#831100" stroke-width="2"/>
+<text x="267" y="133.5" font-family="sans-serif" font-size="17" fill="#831100" text-anchor="start">+</text>
+<text x="268" y="178.5" font-family="sans-serif" font-size="17" fill="#831100" text-anchor="start">-</text>
+<text x="255" y="98" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">U1A</text>
+<text x="318" y="200" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">MCP6002</text>
+<polyline points="120,127.5 260,127.5" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="126" y="122.5" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">SENSOR</text>
+<polyline points="305.0,127.5 305.0,50 400,50" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<circle cx="305.0" cy="50" r="4.5" fill="#0000B0"/>
+<polyline points="305.0,50 305.0,20" fill="none" stroke="#800000" stroke-width="2.5"/>
+<polyline points="293.0,20 317.0,20" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="305.0" y="12" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">5V</text>
+<polyline points="400,50 400,65.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="385,65.0 415,65.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="385,75.0 415,75.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="400,75.0 400,90" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="400,90 400,102" fill="none" stroke="#800000" stroke-width="2.5"/>
+<path d="M389,102 L411,102 L400,118 z" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="400" y="135" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">0V</text>
+<text x="420" y="66" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">C1</text>
+<text x="420" y="82" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">100nF 16V</text>
+<polyline points="305.0,172.5 305.0,215" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="305.0,215 305.0,227" fill="none" stroke="#800000" stroke-width="2.5"/>
+<path d="M294.0,227 L316.0,227 L305.0,243 z" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="305.0" y="260" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">0V</text>
+<polyline points="350,150 480,150" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<circle cx="420" cy="150" r="4.5" fill="#0000B0"/>
+<text x="426" y="145" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">AMP-OUT</text>
+<polyline points="260,172.5 230,172.5 230,290" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<circle cx="230" cy="290" r="4.5" fill="#0000B0"/>
+<polyline points="230,290 307.0,290" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<rect x="307.0" y="282" width="36" height="16" fill="#FFFCF8" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="343.0,290 420,290" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="420,290 420,150" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="325" y="276" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="middle">R1  100k</text>
+<polyline points="230,290 230,302.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<rect x="222" y="302.0" width="16" height="36" fill="#FFFCF8" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="230,338.0 230,350" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="230,350 230,362" fill="none" stroke="#800000" stroke-width="2.5"/>
+<path d="M219,362 L241,362 L230,378 z" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="230" y="395" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">0V</text>
+<text x="242" y="316" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">R2</text>
+<text x="242" y="332" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">10k</text>
+</g>
+</svg>

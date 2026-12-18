@@ -1,0 +1,97 @@
+/* Print styling for Aether.pdf, matching the original LaTeX cover. */
+@page {
+  size: A4;
+  margin: 2.5cm 2.5cm 2.5cm 2.5cm;
+  @top-left   { content: "Aether"; color: #646464; font: 9pt Lato, sans-serif;
+                vertical-align: bottom; padding-bottom: 4pt; border-bottom: 0.5pt solid #004C99; }
+  @top-center { content: ""; vertical-align: bottom; border-bottom: 0.5pt solid #004C99; }
+  @top-right  { content: "Schematic Style Guide"; color: #646464; font: 9pt Lato, sans-serif;
+                vertical-align: bottom; padding-bottom: 4pt; border-bottom: 0.5pt solid #004C99; }
+  @bottom-left   { content: "\00A9  Tom Merry 2026"; font: 8.5pt Lato, sans-serif; color: #646464; }
+  @bottom-center { content: counter(page); font: 9pt Lato, sans-serif; }
+}
+@page :first {
+  @top-left { content: none; border: none; } @top-center { content: none; border: none; }
+  @top-right { content: none; border: none; } @bottom-left { content: none; }
+  @bottom-center { content: none; }
+}
+
+html { font: 10.5pt/1.45 "Noto Sans", Lato, sans-serif; color: #1a1a1a; }
+body { margin: 0; }
+footer { display: none; }  /* page margins carry the footer */
+
+/* ---- Cover page ---- */
+h1.title {
+  margin: 4cm 0 0; padding-top: 1.5cm; border-top: 3pt solid #004C99;
+  text-align: center; font: bold 40pt Lato, sans-serif; color: #004C99;
+}
+p.subtitle, h2.subtitle { text-align: center; font: 26pt Lato, sans-serif; color: #1a1a1a; margin: 0.3cm 0 2cm; }
+dl.docinfo { display: block; text-align: center; margin: 0 0 3cm; }
+dl.docinfo dt { display: none; }
+dl.docinfo dd { margin: 0 0 0.35cm; font-size: 14pt; }
+dl.docinfo dd.version { font-weight: bold; font-size: 16pt; }
+dl.docinfo dd.version::before { content: "Version "; }
+dl.docinfo dd.copyright { font-size: 10pt; color: #646464; }
+.epigraph { text-align: center; font-size: 14pt; color: #333; margin: 0;
+            padding-bottom: 1.5cm; border-bottom: 1pt solid #646464; }
+
+/* ---- Contents ---- */
+nav.contents { break-before: page; break-after: page; }
+nav.contents p.topic-title { font: bold 20pt Lato, sans-serif; color: #004C99; }
+nav.contents ul { list-style: none; padding-left: 1.2em; margin: 0; }
+nav.contents > ul { padding-left: 0; }
+nav.contents a { color: #1a1a1a; text-decoration: none; }
+nav.contents a::after { content: leader(".") target-counter(attr(href), page); }
+nav.contents > ul > li { margin-top: 0.5em; font-weight: bold; }
+nav.contents > ul > li li { font-weight: normal; }
+
+/* ---- Headings ---- */
+h2, h3, h4, h5 { font-family: Lato, sans-serif; color: #004C99; break-after: avoid; line-height: 1.2; }
+main > section, body > section, div.document > section { break-before: page; }
+section > h2 { font-size: 22pt; margin: 0 0 0.5em; padding-bottom: 0.15em; border-bottom: 1pt solid #004C99; }
+section section > h3 { font-size: 15pt; margin: 1.3em 0 0.4em; }
+section section section > h4 { font-size: 12pt; margin: 1.1em 0 0.3em; }
+.sectnum { color: #646464; margin-right: 0.3em; }
+h2 a, h3 a, h4 a { color: inherit; text-decoration: none; }
+
+/* ---- Body ---- */
+p { margin: 0 0 0.65em; text-align: left; orphans: 3; widows: 3; }
+a { color: #004C99; text-decoration: none; }
+ul, ol { margin: 0 0 0.7em; padding-left: 1.4em; }
+li { margin-bottom: 0.2em; }
+code, tt, span.pre { font-family: "DejaVu Sans Mono", monospace; font-size: 0.88em; }
+code.literal { background: #F1F3F7; padding: 0 0.2em; border-radius: 2pt; }
+
+/* ---- Figures ---- */
+figure { margin: 1em auto 1.2em; text-align: center; break-inside: avoid; }
+figure img, figure object { max-width: 100%; height: auto; }
+figcaption { font-size: 9pt; color: #444; margin-top: 0.4em; text-align: center; }
+figcaption p { margin: 0; }
+
+/* ---- Tables ---- */
+table { border-collapse: collapse; margin: 0.8em auto 1.2em; break-inside: avoid; font-size: 10pt; }
+table caption { font: bold 10pt Lato, sans-serif; color: #004C99; margin-bottom: 0.3em; }
+th, td { border: 0.6pt solid #9aa3b5; padding: 4pt 9pt; text-align: left; vertical-align: top; }
+th { background: #E8EDF5; }
+
+/* Keep cover paragraphs centred despite the body p rule above. */
+dl.docinfo p, .epigraph p { text-align: center; margin: 0; }
+
+/* Long tables may split across pages; header row repeats. */
+table { break-inside: auto; }
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+
+/* Review checklist: boxes replace bullets, compact so it fits one page. */
+section#review-checklist ul { list-style: none; padding-left: 0.4em; margin-bottom: 0.4em; }
+section#review-checklist li { margin-bottom: 0.1em; }
+section#review-checklist li p { margin: 0; }
+section#review-checklist p strong { color: #004C99; }
+section#review-checklist > p { margin: 0.6em 0 0.2em; }
+
+/* No paragraph spacing inside table cells. */
+td p, th p { margin: 0; }
+
+/* Keep the longer checklist on one page. */
+section#review-checklist { font-size: 9.6pt; }
+section#review-checklist li { margin-bottom: 0; }

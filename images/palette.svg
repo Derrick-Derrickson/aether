@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 394" width="420" height="394">
+<rect width="420" height="394" fill="white"/>
+<rect x="10" y="10" width="60" height="26" fill="#0000B0" stroke="#888"/>
+<text x="85" y="28" font-family="sans-serif" font-size="15" fill="#222">Wire</text>
+<text x="410" y="28" font-family="monospace" font-size="15" fill="#222" text-anchor="end">#0000B0</text>
+<rect x="10" y="44" width="60" height="26" fill="#0000FF" stroke="#888"/>
+<text x="85" y="62" font-family="sans-serif" font-size="15" fill="#222">Passive</text>
+<text x="410" y="62" font-family="monospace" font-size="15" fill="#222" text-anchor="end">#0000FF</text>
+<rect x="10" y="78" width="60" height="26" fill="#FEFECE" stroke="#888"/>
+<text x="85" y="96" font-family="sans-serif" font-size="15" fill="#222">IC Body</text>
+<text x="410" y="96" font-family="monospace" font-size="15" fill="#222" text-anchor="end">#FEFECE</text>
+<rect x="10" y="112" width="60" height="26" fill="#831100" stroke="#888"/>
+<text x="85" y="130" font-family="sans-serif" font-size="15" fill="#222">IC Outline and Pins</text>
+<text x="410" y="130" font-family="monospace" font-size="15" fill="#222" text-anchor="end">#831100</text>
+<rect x="10" y="146" width="60" height="26" fill="#0000FF" stroke="#888"/>
+<text x="85" y="164" font-family="sans-serif" font-size="15" fill="#222">Title Text</text>
+<text x="410" y="164" font-family="monospace" font-size="15" fill="#222" text-anchor="end">#0000FF</text>
+<rect x="10" y="180" width="60" height="26" fill="#00A000" stroke="#888"/>
+<text x="85" y="198" font-family="sans-serif" font-size="15" fill="#222">Design Notes</text>
+<text x="410" y="198" font-family="monospace" font-size="15" fill="#222" text-anchor="end">#00A000</text>
+<rect x="10" y="214" width="60" height="26" fill="#D00000" stroke="#888"/>
+<text x="85" y="232" font-family="sans-serif" font-size="15" fill="#222">Layout Notes</text>
+<text x="410" y="232" font-family="monospace" font-size="15" fill="#222" text-anchor="end">#D00000</text>
+<rect x="10" y="248" width="60" height="26" fill="#800000" stroke="#888"/>
+<text x="85" y="266" font-family="sans-serif" font-size="15" fill="#222">Net Labels and Power Ports</text>
+<text x="410" y="266" font-family="monospace" font-size="15" fill="#222" text-anchor="end">#800000</text>
+<rect x="10" y="282" width="60" height="26" fill="#FFFF80" stroke="#888"/>
+<text x="85" y="300" font-family="sans-serif" font-size="15" fill="#222">Port Fill</text>
+<text x="410" y="300" font-family="monospace" font-size="15" fill="#222" text-anchor="end">#FFFF80</text>
+<rect x="10" y="316" width="60" height="26" fill="#80FF80" stroke="#888"/>
+<text x="85" y="334" font-family="sans-serif" font-size="15" fill="#222">Sheet Symbol Fill</text>
+<text x="410" y="334" font-family="monospace" font-size="15" fill="#222" text-anchor="end">#80FF80</text>
+<rect x="10" y="350" width="60" height="26" fill="#FFFCF8" stroke="#888"/>
+<text x="85" y="368" font-family="sans-serif" font-size="15" fill="#222">Sheet Background</text>
+<text x="410" y="368" font-family="monospace" font-size="15" fill="#222" text-anchor="end">#FFFCF8</text>
+</svg>

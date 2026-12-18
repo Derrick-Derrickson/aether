@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 315" width="720" height="315">
+<rect width="720" height="315" fill="#FFFCF8"/>
+<g transform="translate(0,30)">
+<rect x="120" y="50" width="110" height="140" fill="#FEFECE" stroke="#831100" stroke-width="2"/>
+<text x="120" y="42" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">U1</text>
+<text x="120" y="210" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">24C02</text>
+<polyline points="120,70 90,70" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="126" y="75" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="start">A0</text>
+<text x="105.0" y="66" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">1</text>
+<polyline points="120,105 90,105" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="126" y="110" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="start">A1</text>
+<text x="105.0" y="101" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">2</text>
+<polyline points="120,140 90,140" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="126" y="145" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="start">A2</text>
+<text x="105.0" y="136" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">3</text>
+<polyline points="120,175 90,175" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="126" y="180" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="start">GND</text>
+<text x="105.0" y="171" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">4</text>
+<polyline points="230,70 260,70" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="224" y="75" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">VCC</text>
+<text x="245.0" y="66" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">8</text>
+<polyline points="230,105 260,105" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="224" y="110" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">WP</text>
+<text x="245.0" y="101" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">7</text>
+<polyline points="230,140 260,140" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="224" y="145" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">SCL</text>
+<text x="245.0" y="136" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">6</text>
+<polyline points="230,175 260,175" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="224" y="180" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">SDA</text>
+<text x="245.0" y="171" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">5</text>
+<polyline points="90,175 60,175 60,195" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="60,195 60,207" fill="none" stroke="#800000" stroke-width="2.5"/>
+<path d="M49,207 L71,207 L60,223 z" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="60" y="240" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">0V</text>
+<polyline points="260,70 290,70 290,40" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="290,40 290,10" fill="none" stroke="#800000" stroke-width="2.5"/>
+<polyline points="278,10 302,10" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="290" y="2" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">3V3</text>
+<polyline points="90,70 70,70 70,175" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="90,105 70,105" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="90,140 70,140" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<circle cx="70" cy="105" r="4.5" fill="#0000B0"/>
+<circle cx="70" cy="140" r="4.5" fill="#0000B0"/>
+<circle cx="70" cy="175" r="4.5" fill="#0000B0"/>
+<polyline points="260,140 300,140" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="266" y="135" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">I2C-SCL</text>
+<polyline points="260,175 300,175" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="266" y="170" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">I2C-SDA</text>
+<polyline points="260,105 285,105 285,195" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="285,195 285,207" fill="none" stroke="#800000" stroke-width="2.5"/>
+<path d="M274,207 L296,207 L285,223 z" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="285" y="240" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">0V</text>
+<text x="170" y="278" font-family="sans-serif" font-size="14" fill="#D00000" text-anchor="middle" font-weight="bold">Package order (avoid)</text>
+<rect x="470" y="70" width="110" height="110" fill="#FEFECE" stroke="#831100" stroke-width="2"/>
+<text x="470" y="62" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">U1</text>
+<text x="470" y="200" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">24C02</text>
+<polyline points="525,70 525,40" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="525" y="87" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="middle">VCC</text>
+<text x="530" y="59.0" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="start">8</text>
+<polyline points="525,40 525,10" fill="none" stroke="#800000" stroke-width="2.5"/>
+<polyline points="513,10 537,10" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="525" y="2" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">3V3</text>
+<polyline points="525,180 525,210" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="525" y="173" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="middle">GND</text>
+<text x="530" y="199.0" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="start">4</text>
+<polyline points="525,210 525,222" fill="none" stroke="#800000" stroke-width="2.5"/>
+<path d="M514,222 L536,222 L525,238 z" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="525" y="255" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">0V</text>
+<polyline points="470,95 440,95" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="476" y="100" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="start">A0</text>
+<text x="455.0" y="91" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">1</text>
+<polyline points="470,117 440,117" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="476" y="122" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="start">A1</text>
+<text x="455.0" y="113" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">2</text>
+<polyline points="470,139 440,139" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="476" y="144" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="start">A2</text>
+<text x="455.0" y="135" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">3</text>
+<polyline points="470,161 440,161" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="476" y="166" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="start">WP</text>
+<text x="455.0" y="157" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">7</text>
+<polyline points="440,95 425,95 425,175" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="440,117 425,117" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<circle cx="425" cy="117" r="4.5" fill="#0000B0"/>
+<polyline points="440,139 425,139" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<circle cx="425" cy="139" r="4.5" fill="#0000B0"/>
+<polyline points="440,161 425,161" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<circle cx="425" cy="161" r="4.5" fill="#0000B0"/>
+<polyline points="425,175 425,187" fill="none" stroke="#800000" stroke-width="2.5"/>
+<path d="M414,187 L436,187 L425,203 z" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="425" y="220" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">0V</text>
+<polyline points="580,110 610,110" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="574" y="115" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">SCL</text>
+<text x="595.0" y="106" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">6</text>
+<polyline points="610,110 685,110" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="618" y="105" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">I2C-SCL</text>
+<polyline points="580,135 610,135" fill="none" stroke="#831100" stroke-width="2"/>
+<text x="574" y="140" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="end">SDA</text>
+<text x="595.0" y="131" font-family="sans-serif" font-size="11" fill="#000080" text-anchor="middle">5</text>
+<polyline points="610,135 685,135" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="618" y="130" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">I2C-SDA</text>
+<text x="525" y="278" font-family="sans-serif" font-size="14" fill="#00A000" text-anchor="middle" font-weight="bold">Grouped by function (use)</text>
+</g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320">
+<rect width="760" height="320" fill="#FFFCF8"/>
+<g transform="translate(0,0)">
+<rect x="20" y="30" width="340" height="240" fill="none" stroke="#333" stroke-width="1"/>
+<rect x="28" y="38" width="156" height="108" fill="none" stroke="#0000B0" stroke-width="4"/>
+<text x="36" y="58" font-family="sans-serif" font-size="13" fill="#0000FF" text-anchor="start" font-weight="bold">POWER</text>
+<rect x="78" y="93" width="34" height="26" fill="#FEFECE" stroke="#831100" stroke-width="1"/>
+<polyline points="53,106 78,106" fill="none" stroke="#0000B0" stroke-width="1.5"/>
+<polyline points="112,106 138,106" fill="none" stroke="#0000B0" stroke-width="1.5"/>
+<rect x="192" y="38" width="160" height="108" fill="none" stroke="#0000B0" stroke-width="4"/>
+<text x="200" y="58" font-family="sans-serif" font-size="13" fill="#0000FF" text-anchor="start" font-weight="bold">MCU</text>
+<rect x="242" y="93" width="34" height="26" fill="#FEFECE" stroke="#831100" stroke-width="1"/>
+<polyline points="217,106 242,106" fill="none" stroke="#0000B0" stroke-width="1.5"/>
+<polyline points="276,106 302,106" fill="none" stroke="#0000B0" stroke-width="1.5"/>
+<rect x="28" y="154" width="196" height="108" fill="none" stroke="#0000B0" stroke-width="4"/>
+<text x="36" y="174" font-family="sans-serif" font-size="13" fill="#0000FF" text-anchor="start" font-weight="bold">SENSORS</text>
+<rect x="78" y="209" width="34" height="26" fill="#FEFECE" stroke="#831100" stroke-width="1"/>
+<polyline points="53,222 78,222" fill="none" stroke="#0000B0" stroke-width="1.5"/>
+<polyline points="112,222 138,222" fill="none" stroke="#0000B0" stroke-width="1.5"/>
+<rect x="232" y="154" width="120" height="108" fill="none" stroke="#0000B0" stroke-width="4"/>
+<text x="240" y="174" font-family="sans-serif" font-size="13" fill="#0000FF" text-anchor="start" font-weight="bold">CONNECTORS</text>
+<rect x="282" y="209" width="34" height="26" fill="#FEFECE" stroke="#831100" stroke-width="1"/>
+<polyline points="257,222 282,222" fill="none" stroke="#0000B0" stroke-width="1.5"/>
+<polyline points="316,222 342,222" fill="none" stroke="#0000B0" stroke-width="1.5"/>
+<text x="190" y="300" font-family="sans-serif" font-size="14" fill="#D00000" text-anchor="middle" font-weight="bold">A box per compartment (avoid)</text>
+<rect x="400" y="30" width="340" height="240" fill="none" stroke="#333" stroke-width="1"/>
+<polyline points="400,150 740,150" fill="none" stroke="#0000B0" stroke-width="4"/>
+<polyline points="570,30 570,150" fill="none" stroke="#0000B0" stroke-width="4"/>
+<polyline points="620,150 620,270" fill="none" stroke="#0000B0" stroke-width="4"/>
+<text x="408" y="50" font-family="sans-serif" font-size="13" fill="#0000FF" text-anchor="start" font-weight="bold">POWER</text>
+<rect x="450" y="85" width="34" height="26" fill="#FEFECE" stroke="#831100" stroke-width="1"/>
+<polyline points="425,98 450,98" fill="none" stroke="#0000B0" stroke-width="1.5"/>
+<polyline points="484,98 510,98" fill="none" stroke="#0000B0" stroke-width="1.5"/>
+<text x="578" y="50" font-family="sans-serif" font-size="13" fill="#0000FF" text-anchor="start" font-weight="bold">MCU</text>
+<rect x="620" y="85" width="34" height="26" fill="#FEFECE" stroke="#831100" stroke-width="1"/>
+<polyline points="595,98 620,98" fill="none" stroke="#0000B0" stroke-width="1.5"/>
+<polyline points="654,98 680,98" fill="none" stroke="#0000B0" stroke-width="1.5"/>
+<text x="408" y="170" font-family="sans-serif" font-size="13" fill="#0000FF" text-anchor="start" font-weight="bold">SENSORS</text>
+<rect x="450" y="205" width="34" height="26" fill="#FEFECE" stroke="#831100" stroke-width="1"/>
+<polyline points="425,218 450,218" fill="none" stroke="#0000B0" stroke-width="1.5"/>
+<polyline points="484,218 510,218" fill="none" stroke="#0000B0" stroke-width="1.5"/>
+<text x="628" y="170" font-family="sans-serif" font-size="13" fill="#0000FF" text-anchor="start" font-weight="bold">CONNECTORS</text>
+<rect x="670" y="205" width="34" height="26" fill="#FEFECE" stroke="#831100" stroke-width="1"/>
+<polyline points="645,218 670,218" fill="none" stroke="#0000B0" stroke-width="1.5"/>
+<polyline points="704,218 730,218" fill="none" stroke="#0000B0" stroke-width="1.5"/>
+<text x="570" y="300" font-family="sans-serif" font-size="14" fill="#00A000" text-anchor="middle" font-weight="bold">Single dividing lines (use)</text>
+</g>
+</svg>

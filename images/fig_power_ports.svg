@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 350" width="700" height="350">
+<rect width="700" height="350" fill="#FFFCF8"/>
+<g transform="translate(0,20)">
+<polyline points="80,200 80,170" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="80,170 80,140" fill="none" stroke="#800000" stroke-width="2.5"/>
+<polyline points="68,140 92,140" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="80" y="132" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">12V</text>
+<polyline points="190,140 190,165" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="190,165 190,177" fill="none" stroke="#800000" stroke-width="2.5"/>
+<path d="M179,177 L201,177 L190,193 z" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="190" y="210" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">0V</text>
+<polyline points="300,140 300,170" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="300,170 300,200" fill="none" stroke="#800000" stroke-width="2.5"/>
+<polyline points="288,200 312,200" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="300" y="218" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">-12V</text>
+<text x="80" y="255" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="middle">Positive rail</text>
+<text x="190" y="255" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="middle">0V</text>
+<text x="300" y="255" font-family="sans-serif" font-size="13" fill="#000080" text-anchor="middle">Negative rail</text>
+<polygon points="440,135.0 440,215.0 520,175" fill="#FEFECE" stroke="#831100" stroke-width="2"/>
+<text x="447" y="161.0" font-family="sans-serif" font-size="17" fill="#831100" text-anchor="start">+</text>
+<text x="448" y="201.0" font-family="sans-serif" font-size="17" fill="#831100" text-anchor="start">-</text>
+<text x="435" y="128" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">U2</text>
+<polyline points="380,155.0 440,155.0" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="384" y="150.0" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">SIG-IN</text>
+<polyline points="380,195.0 440,195.0" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="384" y="190.0" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">SIG-FB</text>
+<polyline points="520,175 555,175" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="524" y="170" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">SIG-OUT</text>
+<polyline points="480.0,155.0 480.0,80 620,80" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<circle cx="480.0" cy="80" r="4.5" fill="#0000B0"/>
+<polyline points="480.0,80 480.0,50" fill="none" stroke="#800000" stroke-width="2.5"/>
+<polyline points="468.0,50 492.0,50" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="480.0" y="42" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">12V</text>
+<polyline points="480.0,195.0 480.0,270 620,270" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<circle cx="480.0" cy="270" r="4.5" fill="#0000B0"/>
+<polyline points="480.0,270 480.0,300" fill="none" stroke="#800000" stroke-width="2.5"/>
+<polyline points="468.0,300 492.0,300" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="480.0" y="318" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">-12V</text>
+<polyline points="620,80 620,122.5" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="605,122.5 635,122.5" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="605,132.5 635,132.5" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="620,132.5 620,175" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="620,175 620,217.5" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="605,217.5 635,217.5" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="605,227.5 635,227.5" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="620,227.5 620,270" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<circle cx="620" cy="175" r="4.5" fill="#0000B0"/>
+<polyline points="620,175 655,175" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="655,175 655,187" fill="none" stroke="#800000" stroke-width="2.5"/>
+<path d="M644,187 L666,187 L655,203 z" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="655" y="220" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">0V</text>
+<text x="596" y="116" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="end">C1</text>
+<text x="596" y="132" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="end">100nF 25V</text>
+<text x="596" y="216" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="end">C2</text>
+<text x="596" y="232" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="end">100nF 25V</text>
+</g>
+</svg>

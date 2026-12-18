@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 122" width="260" height="122">
+<rect width="260" height="122" fill="#FFFCF8"/>
+<g stroke="#0000FF" stroke-width="2.5" fill="none">
+ <line x1="20" y1="55" x2="240" y2="55"/>
+ <rect x="122" y="33" width="16" height="44" fill="#FFFCF8" transform="rotate(45 130 55)"/>
+</g>
+<g font-family="sans-serif" fill="#000080" font-size="15" text-anchor="middle"><text x="130" y="22">FB1</text><text x="130" y="94">600R @ 100MHz</text><text x="130" y="114">2A</text></g>
+</svg>

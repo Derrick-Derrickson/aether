@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 340" width="460" height="340">
+<rect width="460" height="340" fill="#FFFCF8"/>
+<g transform="translate(0,10)">
+<polyline points="300,70 300,40" fill="none" stroke="#800000" stroke-width="2.5"/>
+<polyline points="288,40 312,40" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="300" y="32" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">12V</text>
+<circle cx="300" cy="70" r="4.5" fill="#0000B0"/>
+<polyline points="300,70 300,80" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<path d="M300,80 a10,10 0 0 1 0,20 a10,10 0 0 1 0,20 a10,10 0 0 1 0,20 a10,10 0 0 1 0,20" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="300,160 300,170" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="285" y="116" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="end">L1</text>
+<text x="285" y="132" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="end">SOLENOID</text>
+<polyline points="300,70 370,70 370,95" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="370,95 370,105.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="359,105.0 381,105.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polygon points="359,125.0 381,125.0 370,105.0" fill="#0000FF" stroke="#0000FF" stroke-width="2"/>
+<polyline points="370,125.0 370,135" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="370,135 370,170 300,170" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<circle cx="300" cy="170" r="4.5" fill="#0000B0"/>
+<text x="384" y="112" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">D1</text>
+<text x="384" y="128" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">SS14</text>
+<polyline points="270,205 288,205" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="288,192 288,218" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="294,190 294,220" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="294,195 300,195 300,175" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="294,215 300,215 300,235" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polygon points="294,205 302,200 302,210" fill="#0000FF" stroke="#0000FF" stroke-width="1.5"/>
+<polyline points="302,205 300,205 300,215" fill="none" stroke="#0000FF" stroke-width="2"/>
+<polyline points="300,170 300,175" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="316" y="202" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">Q1</text>
+<text x="316" y="218" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="start">AO3400A</text>
+<polyline points="300,235 300,247" fill="none" stroke="#800000" stroke-width="2.5"/>
+<path d="M289,247 L311,247 L300,263 z" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="300" y="280" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">0V</text>
+<polyline points="270,205 230,205" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<circle cx="230" cy="205" r="4.5" fill="#0000B0"/>
+<polyline points="150,205 172.0,205" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<rect x="172.0" y="197" width="36" height="16" fill="#FFFCF8" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="208.0,205 230,205" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<text x="190" y="190" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="middle">R1  100R</text>
+<polyline points="150,205 60,205" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<text x="64" y="200" font-family="sans-serif" font-size="13" fill="#800000" text-anchor="start">SOL-EN</text>
+<polyline points="230,205 230,217.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<rect x="222" y="217.0" width="16" height="36" fill="#FFFCF8" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="230,253.0 230,265" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="230,265 230,277" fill="none" stroke="#800000" stroke-width="2.5"/>
+<path d="M219,277 L241,277 L230,293 z" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="230" y="310" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">0V</text>
+<text x="218" y="232" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="end">R2</text>
+<text x="218" y="248" font-family="sans-serif" font-size="14" fill="#000080" text-anchor="end">10k</text>
+</g>
+</svg>

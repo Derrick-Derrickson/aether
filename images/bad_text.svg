@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230" width="720" height="230">
+<rect width="720" height="230" fill="#FFFCF8"/>
+<g transform="translate(0,0)">
+<polyline points="40,60 200,60" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<circle cx="90" cy="60" r="4.5" fill="#0000B0"/>
+<circle cx="150" cy="60" r="4.5" fill="#0000B0"/>
+<polyline points="90,60 90,87.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<rect x="82" y="87.0" width="16" height="36" fill="#FFFCF8" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="90,123.0 90,150" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="150,60 150,100.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="135,100.0 165,100.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="135,110.0 165,110.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="150,110.0 150,150" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<text x="100" y="100" font-family="sans-serif" font-size="14" fill="#0000FF" text-anchor="start">R1</text>
+<text x="100" y="118" font-family="sans-serif" font-size="14" fill="#0000FF" text-anchor="start">10k</text>
+<text x="130" y="118" font-family="sans-serif" font-size="14" fill="#0000FF" text-anchor="start">C1</text>
+<text x="130" y="136" font-family="sans-serif" font-size="14" fill="#0000FF" text-anchor="start">100nF</text>
+<polyline points="90,150 90,160 150,160 150,150" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="120,160 120,165" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="120,165 120,177" fill="none" stroke="#800000" stroke-width="2.5"/>
+<path d="M109,177 L131,177 L120,193 z" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="120" y="210" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">0V</text>
+<text x="120" y="222" font-family="sans-serif" font-size="14" fill="#D00000" text-anchor="middle" font-weight="bold">Overlapping (avoid)</text>
+<polyline points="280,60 440,60" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<circle cx="330" cy="60" r="4.5" fill="#0000B0"/>
+<circle cx="390" cy="60" r="4.5" fill="#0000B0"/>
+<polyline points="330,60 330,87.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<rect x="322" y="87.0" width="16" height="36" fill="#FFFCF8" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="330,123.0 330,150" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="390,60 390,100.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="375,100.0 405,100.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="375,110.0 405,110.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="390,110.0 390,150" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<text x="318" y="125" font-family="sans-serif" font-size="14" fill="#0000FF" text-anchor="start" transform="rotate(-90 318 125)">R1  10k</text>
+<text x="378" y="130" font-family="sans-serif" font-size="14" fill="#0000FF" text-anchor="start" transform="rotate(-90 378 130)">C1  100nF</text>
+<polyline points="330,150 330,160 390,160 390,150" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="360,160 360,165" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="360,165 360,177" fill="none" stroke="#800000" stroke-width="2.5"/>
+<path d="M349,177 L371,177 L360,193 z" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="360" y="210" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">0V</text>
+<text x="360" y="222" font-family="sans-serif" font-size="14" fill="#D00000" text-anchor="middle" font-weight="bold">Rotated (avoid)</text>
+<polyline points="510,60 700,60" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<circle cx="550" cy="60" r="4.5" fill="#0000B0"/>
+<circle cx="640" cy="60" r="4.5" fill="#0000B0"/>
+<polyline points="550,60 550,87.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<rect x="542" y="87.0" width="16" height="36" fill="#FFFCF8" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="550,123.0 550,150" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="640,60 640,100.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="625,100.0 655,100.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="625,110.0 655,110.0" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<polyline points="640,110.0 640,150" fill="none" stroke="#0000FF" stroke-width="2.5"/>
+<text x="562" y="100" font-family="sans-serif" font-size="14" fill="#0000FF" text-anchor="start">R1</text>
+<text x="562" y="118" font-family="sans-serif" font-size="14" fill="#0000FF" text-anchor="start">10k</text>
+<text x="652" y="100" font-family="sans-serif" font-size="14" fill="#0000FF" text-anchor="start">C1</text>
+<text x="652" y="118" font-family="sans-serif" font-size="14" fill="#0000FF" text-anchor="start">100nF</text>
+<text x="652" y="136" font-family="sans-serif" font-size="14" fill="#0000FF" text-anchor="start">16V</text>
+<polyline points="550,150 550,160 640,160 640,150" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="595,160 595,165" fill="none" stroke="#0000B0" stroke-width="2.5"/>
+<polyline points="595,165 595,177" fill="none" stroke="#800000" stroke-width="2.5"/>
+<path d="M584,177 L606,177 L595,193 z" fill="none" stroke="#800000" stroke-width="2.5"/>
+<text x="595" y="210" font-family="sans-serif" font-size="14" fill="#800000" text-anchor="middle">0V</text>
+<text x="600" y="222" font-family="sans-serif" font-size="14" fill="#00A000" text-anchor="middle" font-weight="bold">Horizontal and clear (use)</text>
+</g>
+</svg>
