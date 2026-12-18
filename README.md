@@ -18,6 +18,6 @@ python3 tools/figures.py
 
 ## Licence
 
-© Tom Merry 2026. Licensed under [CC BY-NC-SA 4.0](LICENSE): you may use, share and adapt it with attribution, but not for commercial purposes, and adaptations must use the same licence.
+© Tom Merry 2026. Licensed under [CC BY-SA 4.0](LICENSE): anyone, including businesses, may use, share and adapt it, commercially or not, with attribution. Shared or adapted versions must use the same licence.
 
 Contributions aren't being accepted; feel free to fork.
